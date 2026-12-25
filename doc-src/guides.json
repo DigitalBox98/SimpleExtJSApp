@@ -1,0 +1,25 @@
+[
+        {
+            "title": "API guides",
+            "items": [
+                {
+                    "name": "getting_started",
+                    "url": "guides/getting_started",
+                    "title": "Getting started with API",
+                    "description": "Introduction to the API guides."
+                },
+                {
+                    "name": "basic",
+                    "url": "guides/basic",
+                    "title": "Basic application how to",
+                    "description": "Description on how to write a simple DSM Application"
+                },
+                {
+                    "name": "api_call",
+                    "url": "guides/api_call",
+                    "title": "Calling DSM API",
+                    "description": "Description on how to call DSM API via ExtJS"
+                }
+            ]
+        }
+]
